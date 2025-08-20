@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Air Detox - CO₂ Capture Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5D5CDE',
+                        primaryDark: '#4A49C7',
+                        accent: '#00D4AA',
+                        accentDark: '#00B894'
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.6s ease-in-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'float': 'float 3s ease-in-out infinite'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #5D5CDE 0%, #00D4AA 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(93, 92, 222, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
+    <!-- Navigation -->
+    <nav class="bg-white dark:bg-gray-800 shadow-lg sticky top-0 z-50 border-b border-gray-200 dark:border-gray-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i data-lucide="leaf" class="h-8 w-8 text-primary mr-3"></i>
+                        <span class="text-xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Urban Air Detox</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#overview" class="text-gray-700 dark:text-gray-300 hover:text-primary transition-colors">Overview</a>
+                    <a href="#technical" class="text-gray-700 dark:text-gray-300 hover:text-primary transition-colors">Technical</a>
+                    <a href="#results" class="text-gray-700 dark:text-gray-300 hover:text-primary transition-colors">Results</a>
+                    <a href="#recommendations" class="text-gray-700 dark:text-gray-300 hover:text-primary transition-colors">Future</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="animate-fade-in">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">Urban Air Detox</h1>
+                <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto opacity-90">
+                    Revolutionary CO₂ Capture Technology for Climate Change Mitigation
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <div class="bg-white/20 backdrop-blur-sm rounded-lg p-4 animate-float">
+                        <div class="text-3xl font-bold">49%</div>
+                        <div class="text-sm opacity-80">Global Warming Rise</div>
+                        <div class="text-xs opacity-70">2016-2022</div>
+                    </div>
+                    <div class="bg-white/20 backdrop-blur-sm rounded-lg p-4 animate-float" style="animation-delay: 0.5s">
+                        <div class="text-3xl font-bold">63%</div>
+                        <div class="text-sm opacity-80">CO₂ Emissions</div>
+                        <div class="text-xs opacity-70">Of total pollution</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="py-16 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 animate-slide-up">Project Overview</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-8">
+                    <div class="flex items-center mb-4">
+                        <i data-lucide="alert-triangle" class="h-8 w-8 text-red-500 mr-3"></i>
+                        <h3 class="text-2xl font-bold text-red-600 dark:text-red-400">The Main Problem</h3>
+                    </div>
+                    <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                        Air pollution from industries, vehicles, and other sources has caused global warming to rise by 49% from 2016 to 2022. 
+                        63% of this increase is due to carbon dioxide emissions, creating an urgent need for effective CO₂ capture solutions.
+                    </p>
+                </div>
+                
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-8">
+                    <div class="flex items-center mb-4">
+                        <i data-lucide="target" class="h-8 w-8 text-primary mr-3"></i>
+                        <h3 class="text-2xl font-bold text-primary">Project Objective</h3>
+                    </div>
+                    <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                        Reduce climate change by solidifying carbon dioxide emissions, especially from the Asyut Cement Industry. 
+                        Using principles like the ideal gas law (PV=nRT), capture CO₂ and convert it into useful products like ink and medication.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Scale Comparison -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card-hover bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-blue-900/20 dark:to-indigo-900/20 rounded-xl shadow-lg p-8">
+                    <h3 class="text-2xl font-bold mb-6 text-blue-700 dark:text-blue-300">Large Scale - Cement Industry</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i data-lucide="factory" class="h-5 w-5 text-blue-600 mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">0.8 tons CO₂ per ton of cement</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-lucide="circle" class="h-5 w-5 text-blue-600 mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Chimney diameter: 470cm</span>
+                        </div>
+                        <div class="bg-blue-100 dark:bg-blue-800/30 rounded-lg p-4">
+                            <div class="text-sm font-medium text-blue-800 dark:text-blue-200">Required Volume</div>
+                            <div class="text-lg font-bold text-blue-700 dark:text-blue-300">3.44599 × 10⁻⁵ cm³</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-gradient-to-br from-green-50 to-emerald-100 dark:from-green-900/20 dark:to-emerald-900/20 rounded-xl shadow-lg p-8">
+                    <h3 class="text-2xl font-bold mb-6 text-green-700 dark:text-green-300">Small Scale - Wood Burning</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i data-lucide="flame" class="h-5 w-5 text-green-600 mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">1.7kg CO₂ per 1kg wood burned</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-lucide="cylinder" class="h-5 w-5 text-green-600 mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">35cm diameter × 37cm height</span>
+                        </div>
+                        <div class="bg-green-100 dark:bg-green-800/30 rounded-lg p-4">
+                            <div class="text-sm font-medium text-green-800 dark:text-green-200">Maximum Volume</div>
+                            <div class="text-lg font-bold text-green-700 dark:text-green-300">7.32356 × 10⁴ cm³</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Details -->
+    <section id="technical" class="py-16 bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 animate-slide-up">Technical Implementation</h2>
+            
+            <!-- Refrigerant System -->
+            <div class="card-hover bg-gray-50 dark:bg-gray-800 rounded-xl shadow-lg p-8 mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-primary flex items-center">
+                    <i data-lucide="snowflake" class="h-6 w-6 mr-3"></i>
+                    Refrigerant System
+                </h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-semibold mb-3 text-lg">System Components:</h4>
+                        <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-green-500 mr-2"></i>Copper tube pipes for condenser and evaporator</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-green-500 mr-2"></i>Fan for increased efficiency</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-green-500 mr-2"></i>Filter for large particle capture</li>
+                            <li class="flex items-center"><i data-lucide="check" class="h-4 w-4 text-green-500 mr-2"></i>Refrigerant motor R134A</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="bg-blue-100 dark:bg-blue-900/30 rounded-lg p-6">
+                            <h4 class="font-semibold mb-3 text-blue-800 dark:text-blue-200">Performance Specs</h4>
+                            <div class="space-y-2">
+                                <div class="flex justify-between">
+                                    <span class="text-blue-700 dark:text-blue-300">Target Temperature:</span>
+                                    <span class="font-bold text-blue-800 dark:text-blue-200">-60°C</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-blue-700 dark:text-blue-300">CO₂ Solidification:</span>
+                                    <span class="font-bold text-blue-800 dark:text-blue-200">-56°C</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Building Steps -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-8 text-center">Prototype Construction Steps</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                        <div class="text-primary text-2xl font-bold mb-3">01</div>
+                        <h4 class="font-semibold mb-2">Structure Building</h4>
+                        <p class="text-sm text-gray-600 dark:text-gray-400">Build cylinder structure (35cm × 37cm) with automatic gate and burning chamber</p>
+                    </div>
+                    
+                    <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                        <div class="text-primary text-2xl font-bold mb-3">02</div>
+                        <h4 class="font-semibold mb-2">Chamber Connection</h4>
+                        <p class="text-sm text-gray-600 dark:text-gray-400">Connect burning chamber with cylinder containing refrigerant system</p>
+                    </div>
+                    
+                    <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                        <div class="text-primary text-2xl font-bold mb-3">03</div>
+                        <h4 class="font-semibold mb-2">Copper Pipe Setup</h4>
+                        <p class="text-sm text-gray-600 dark:text-gray-400">Cut copper pipes (1.5m sets) for condenser and evaporator formation</p>
+                    </div>
+                    
+                    <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                        <div class="text-primary text-2xl font-bold mb-3">04-05</div>
+                        <h4 class="font-semibold mb-2">Coil Formation</h4>
+                        <p class="text-sm text-gray-600 dark:text-gray-400">Wrap copper pipes in cylinder and elliptical shapes for evaporator and condenser</p>
+                    </div>
+                    
+                    <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                        <div class="text-primary text-2xl font-bold mb-3">06-08</div>
+                        <h4 class="font-semibold mb-2">System Integration</h4>
+                        <p class="text-sm text-gray-600 dark:text-gray-400">Connect components with capillary, mount on wooden bar, install fan</p>
+                    </div>
+                    
+                    <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                        <div class="text-primary text-2xl font-bold mb-3">09-12</div>
+                        <h4 class="font-semibold mb-2">Final Assembly</h4>
+                        <p class="text-sm text-gray-600 dark:text-gray-400">Install R134A motor, fill Freon gas, connect power, achieve -60°C operation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="py-16 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 animate-slide-up">Project Results</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-8 text-center">
+                    <div class="text-4xl font-bold text-primary mb-2">-60°C</div>
+                    <div class="text-lg font-semibold mb-2">Temperature Achieved</div>
+                    <div class="text-sm text-gray-600 dark:text-gray-400">In just 20 seconds</div>
+                </div>
+                
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-8 text-center">
+                    <div class="text-4xl font-bold text-accent mb-2">423 KPa</div>
+                    <div class="text-lg font-semibold mb-2">Pressure Collected</div>
+                    <div class="text-sm text-gray-600 dark:text-gray-400">Required for solidification</div>
+                </div>
+                
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-8 text-center">
+                    <div class="text-4xl font-bold text-green-500 mb-2">30s</div>
+                    <div class="text-lg font-semibold mb-2">Solidification Time</div>
+                    <div class="text-sm text-gray-600 dark:text-gray-400">Complete process</div>
+                </div>
+            </div>
+
+            <!-- Product Conversion -->
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-bold mb-4 text-primary flex items-center">
+                        <i data-lucide="flask" class="h-5 w-5 mr-2"></i>
+                        CO₂ + Magnesium Reaction
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="bg-gray-100 dark:bg-gray-600 rounded-lg p-3">
+                            <div class="text-sm font-medium">Products:</div>
+                            <div class="text-gray-700 dark:text-gray-300">• Magnesium Oxide</div>
+                            <div class="text-gray-700 dark:text-gray-300">• Pure Carbon</div>
+                        </div>
+                        <div class="text-sm text-gray-600 dark:text-gray-400">
+                            <strong>Medical Use:</strong> Magnesium oxide used in digestive system medications
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-bold mb-4 text-accent flex items-center">
+                        <i data-lucide="pen-tool" class="h-5 w-5 mr-2"></i>
+                        Pure Carbon + Organic Solutions
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="bg-gray-100 dark:bg-gray-600 rounded-lg p-3">
+                            <div class="text-sm font-medium">Components:</div>
+                            <div class="text-gray-700 dark:text-gray-300">• Acetone (CH₃)₂CO</div>
+                            <div class="text-gray-700 dark:text-gray-300">• Colorless nail polish</div>
+                        </div>
+                        <div class="text-sm text-gray-600 dark:text-gray-400">
+                            <strong>Final Product:</strong> Ink for pens and printers
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Impact Numbers -->
+            <div class="bg-gradient-to-r from-primary to-accent rounded-xl p-8 text-white text-center">
+                <h3 class="text-2xl font-bold mb-6">Environmental Impact</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <div class="text-3xl font-bold mb-2">1.7 kg</div>
+                        <div class="opacity-90">CO₂ captured per kg of wood burned</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold mb-2">3.68×10⁷ tons</div>
+                        <div class="opacity-90">Annual CO₂ reduction potential from cement industry</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Features -->
+    <section class="py-16 bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Advanced Features</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card-hover bg-gray-50 dark:bg-gray-800 rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-bold mb-4 text-primary flex items-center">
+                        <i data-lucide="thermometer" class="h-5 w-5 mr-2"></i>
+                        Temperature Monitoring System
+                    </h3>
+                    <p class="text-gray-700 dark:text-gray-300 mb-4">
+                        Advanced sensor integration for precise temperature measurement and control throughout the solidification process.
+                    </p>
+                    <div class="bg-blue-100 dark:bg-blue-900/30 rounded-lg p-3">
+                        <div class="text-sm font-medium text-blue-800 dark:text-blue-200">Code & Sensor Available</div>
+                    </div>
+                </div>
+                
+                <div class="card-hover bg-gray-50 dark:bg-gray-800 rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-bold mb-4 text-accent flex items-center">
+                        <i data-lucide="smartphone" class="h-5 w-5 mr-2"></i>
+                        Mobile Application
+                    </h3>
+                    <p class="text-gray-700 dark:text-gray-300 mb-4">
+                        Custom mobile app for automated gate control and system monitoring.
+                    </p>
+                    <a href="https://ranyhan12.github.io/ronaaa/" target="_blank" class="inline-flex items-center text-accent hover:text-accentDark transition-colors">
+                        <span>View Application</span>
+                        <i data-lucide="external-link" class="h-4 w-4 ml-1"></i>
+                    </a>
+                </div>
+                
+                <div class="card-hover bg-gray-50 dark:bg-gray-800 rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-bold mb-4 text-green-600 flex items-center">
+                        <i data-lucide="zap" class="h-5 w-5 mr-2"></i>
+                        Thermoelectric Power Generation
+                    </h3>
+                    <p class="text-gray-700 dark:text-gray-300 mb-4">
+                        Peltier cooler generates electricity from the 90°C temperature difference between internal (-60°C) and external (30°C) environments.
+                    </p>
+                    <div class="bg-green-100 dark:bg-green-900/30 rounded-lg p-3">
+                        <div class="text-sm font-medium text-green-800 dark:text-green-200">Self-Sustaining Energy System</div>
+                    </div>
+                </div>
+                
+                <div class="card-hover bg-gray-50 dark:bg-gray-800 rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-bold mb-4 text-purple-600 flex items-center">
+                        <i data-lucide="recycle" class="h-5 w-5 mr-2"></i>
+                        Circular Economy Approach
+                    </h3>
+                    <p class="text-gray-700 dark:text-gray-300 mb-4">
+                        Transforms waste CO₂ emissions into valuable products, creating a sustainable cycle of pollution reduction and resource generation.
+                    </p>
+                    <div class="bg-purple-100 dark:bg-purple-900/30 rounded-lg p-3">
+                        <div class="text-sm font-medium text-purple-800 dark:text-purple-200">Zero Waste Technology</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Recommendations -->
+    <section id="recommendations" class="py-16 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 animate-slide-up">Future Recommendations</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                    <div class="text-accent text-xl mb-3">🌱</div>
+                    <h3 class="font-semibold mb-3">Green Fuel Production</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">Convert solid CO₂ into green fuel instead of ink for enhanced environmental benefits</p>
+                </div>
+                
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                    <div class="text-accent text-xl mb-3">🔬</div>
+                    <h3 class="font-semibold mb-3">Multi-Pollutant Capture</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">Expand to capture nitrogen dioxide, VOCs, and other toxic gases</p>
+                </div>
+                
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                    <div class="text-accent text-xl mb-3">🏭</div>
+                    <h3 class="font-semibold mb-3">Universal Application</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">Apply to all chimney-equipped facilities emitting toxic gases</p>
+                </div>
+                
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                    <div class="text-accent text-xl mb-3">⚡</div>
+                    <h3 class="font-semibold mb-3">Compressor Integration</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">Use compressors for increased pressure and improved efficiency</p>
+                </div>
+                
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                    <div class="text-accent text-xl mb-3">❄️</div>
+                    <h3 class="font-semibold mb-3">Enhanced Cooling</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">Replace refrigerant motor with compressor for greater temperature reduction</p>
+                </div>
+                
+                <div class="card-hover bg-white dark:bg-gray-700 rounded-xl shadow-lg p-6">
+                    <div class="text-accent text-xl mb-3">📈</div>
+                    <h3 class="font-semibold mb-3">Scalability</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">Develop modular systems for different industrial scales and applications</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- References -->
+    <section class="py-16 bg-white dark:bg-gray-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">References</h2>
+            <div class="bg-gray-50 dark:bg-gray-800 rounded-xl p-8">
+                <div class="space-y-4 text-sm text-gray-700 dark:text-gray-300">
+                    <div class="border-l-4 border-primary pl-4">
+                        <p><strong>Marlowe, I. (2003).</strong> Emission factors programme Task 4(b) – Review of cement sector Pollution Inventory. Department for Environment, Food and Rural Affairs.</p>
+                    </div>
+                    <div class="border-l-4 border-primary pl-4">
+                        <p><strong>Shin, Y., Kim, T., Lee, A., & Cho, H. (2019).</strong> Performance Characteristics of Automobile Air Conditioning Using the R134a/R1234yf Mixture. <em>Entropy, 22(1), 4.</em></p>
+                    </div>
+                    <div class="border-l-4 border-primary pl-4">
+                        <p><strong>Bousil, N. (2016).</strong> The Cement Industry in Egypt: Challenges and innovative Cleaner Production solutions. European Roundtable on Sustainable Production and Consumption.</p>
+                    </div>
+                    <div class="border-l-4 border-primary pl-4">
+                        <p><strong>NASA (2023).</strong> Global Surface Temperature | NASA Global Climate Change. Climate Change: Vital Signs of the Planet.</p>
+                    </div>
+                    <div class="border-l-4 border-primary pl-4">
+                        <p><strong>Engineering for Change (2022).</strong> Making Ink Out of Polluted Air.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex items-center justify-center mb-4">
+                <i data-lucide="leaf" class="h-8 w-8 mr-3"></i>
+                <span class="text-2xl font-bold">Urban Air Detox</span>
+            </div>
+            <p class="opacity-90 mb-4">Transforming pollution into solutions for a cleaner future</p>
+            <div class="flex justify-center space-x-6">
+                <a href="#overview" class="hover:text-accent transition-colors">Overview</a>
+                <a href="#technical" class="hover:text-accent transition-colors">Technical</a>
+                <a href="#results" class="hover:text-accent transition-colors">Results</a>
+                <a href="#recommendations" class="hover:text-accent transition-colors">Future</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Dark mode detection
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated elements
+        document.querySelectorAll('.animate-slide-up, .card-hover').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
